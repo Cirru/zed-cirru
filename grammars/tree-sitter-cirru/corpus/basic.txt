@@ -24,22 +24,22 @@ set
   (list
     (token)
     (token)
-    (token))
-  (token)
-  (token)
-  (token)
-  (operator)
-  (token)
+    (number_literal))
+  (number_literal)
   (token)
   (token)
   (operator)
   (token)
   (token)
   (token)
+  (operator)
+  (token)
+  (token)
+  (number_literal)
   (comment_line)
   (token)
   (token)
-  (token)
+  (number_literal)
   (operator)
   (operator)
   (token)
@@ -101,3 +101,21 @@ list ()
 (source_file
   (token)
   (list))
+
+====================================
+tags and special tokens
+====================================
+
+echo :tag-name
+.toString x
+&str:split |hello
+
+------------------------------------
+
+(source_file
+  (token)
+  (tag)
+  (method_call)
+  (token)
+  (method_call)
+  (pipe_string))

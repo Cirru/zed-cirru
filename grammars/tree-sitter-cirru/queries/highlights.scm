@@ -1,38 +1,41 @@
+; Comments
 (comment_line) @comment
 
+; Strings (double-quoted)
 (string) @string
+(string_content) @string
 (escape_sequence) @string.escape
 (invalid_escape) @string.escape
 
+; Operators: $ and ,
 (operator) @operator
 
-[
-  "("
-  ")"
-] @punctuation.bracket
+; Brackets
+["(" ")"] @punctuation.bracket
 
+; Tags: :keyword :tag-name
+(tag) @string.special.symbol
+
+; Numbers: 1, -2, 3.14
+(number_literal) @number
+
+; Pipe strings: |hello
+(pipe_string) @string.special
+
+; Method calls: .toString &str:split
+(method_call) @function
+
+; Keywords (special forms)
 ((token) @keyword
   (#match? @keyword "^(ns|def|defn|defmacro|defatom|defcomp|defstyle|fn|if|if-let|let|let-sugar|case-default|tag-match|quote|quasiquote|try|raise|assert|assert=|assert-not=|when|when-not|cond|and|or|do|loop|recur|macroexpand|macroexpand-all|reset!|swap!|add-watch|remove-watch|set!|import|export)$"))
 
-((token) @boolean
-  (#match? @boolean "^(true|false)$"))
+; Booleans and nil
+(boolean_literal) @constant.builtin
+(nil_literal) @constant.builtin
 
-((token) @constant.builtin
-  (#match? @constant.builtin "^(nil)$"))
-
-((token) @number
-  (#match? @number "^[-+]?[0-9]+(\\.[0-9]+)?$"))
-
-((token) @string.special.symbol
-  (#match? @string.special.symbol "^:"))
-
-((token) @string
-  (#match? @string "^\\|"))
-
+; Special vars: *name*
 ((token) @variable.special
   (#match? @variable.special "^\\*.*\\*$"))
 
-((token) @function
-  (#match? @function "^[.&][^\\s()\"$,;]+$"))
-
+; Fallback: all other tokens
 (token) @variable

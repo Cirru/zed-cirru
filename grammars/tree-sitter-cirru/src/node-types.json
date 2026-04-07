@@ -1,27 +1,5 @@
 [
   {
-    "type": "_form",
-    "named": true,
-    "subtypes": [
-      {
-        "type": "list",
-        "named": true
-      },
-      {
-        "type": "operator",
-        "named": true
-      },
-      {
-        "type": "string",
-        "named": true
-      },
-      {
-        "type": "token",
-        "named": true
-      }
-    ]
-  },
-  {
     "type": "list",
     "named": true,
     "fields": {},
@@ -30,7 +8,43 @@
       "required": false,
       "types": [
         {
-          "type": "_form",
+          "type": "boolean_literal",
+          "named": true
+        },
+        {
+          "type": "list",
+          "named": true
+        },
+        {
+          "type": "method_call",
+          "named": true
+        },
+        {
+          "type": "nil_literal",
+          "named": true
+        },
+        {
+          "type": "number_literal",
+          "named": true
+        },
+        {
+          "type": "operator",
+          "named": true
+        },
+        {
+          "type": "pipe_string",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "tag",
+          "named": true
+        },
+        {
+          "type": "token",
           "named": true
         }
       ]
@@ -51,11 +65,47 @@
       "required": false,
       "types": [
         {
-          "type": "_form",
+          "type": "boolean_literal",
           "named": true
         },
         {
           "type": "comment_line",
+          "named": true
+        },
+        {
+          "type": "list",
+          "named": true
+        },
+        {
+          "type": "method_call",
+          "named": true
+        },
+        {
+          "type": "nil_literal",
+          "named": true
+        },
+        {
+          "type": "number_literal",
+          "named": true
+        },
+        {
+          "type": "operator",
+          "named": true
+        },
+        {
+          "type": "pipe_string",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        },
+        {
+          "type": "tag",
+          "named": true
+        },
+        {
+          "type": "token",
           "named": true
         }
       ]
@@ -105,6 +155,10 @@
     "named": false
   },
   {
+    "type": "boolean_literal",
+    "named": true
+  },
+  {
     "type": "comment_line",
     "named": true
   },
@@ -117,7 +171,27 @@
     "named": true
   },
   {
+    "type": "method_call",
+    "named": true
+  },
+  {
+    "type": "nil_literal",
+    "named": true
+  },
+  {
+    "type": "number_literal",
+    "named": true
+  },
+  {
+    "type": "pipe_string",
+    "named": true
+  },
+  {
     "type": "string_content",
+    "named": true
+  },
+  {
+    "type": "tag",
     "named": true
   },
   {
