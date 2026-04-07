@@ -8,4 +8,4 @@ repository = "https://github.com/Cirru/zed-cirru"
 
 [grammars.cirru]
 repository = "file:///Users/chenyong/repo/cirru/zed-cirru/grammars/tree-sitter-cirru"
-rev = "HEAD"
+rev = "2bdc57174c3f9b26d8d421ee27247b94e4bfcf07"
