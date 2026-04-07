@@ -1,0 +1,31 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "cirru",
+      "camelcase": "Cirru",
+      "scope": "source.cirru",
+      "file-types": ["cirru"],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^cirru$"
+    }
+  ],
+  "metadata": {
+    "version": "0.0.1",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for Cirru",
+    "authors": [
+      {
+        "name": "jiyinyiyong",
+        "email": "jiyinyiyong@gmail.com",
+        "url": "https://tiye.me/"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/nicedoc/zed-cirru"
+    }
+  },
+  "bindings": {
+    "c": true
+  }
+}

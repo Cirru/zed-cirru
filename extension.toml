@@ -1,0 +1,11 @@
+id = "cirru"
+name = "Cirru"
+version = "0.0.1"
+schema_version = 1
+authors = ["Chen Yong"]
+description = "Cirru language support for Zed"
+repository = "https://github.com/Cirru/zed-cirru"
+
+[grammars.cirru]
+repository = "file:///Users/chenyong/repo/cirru/zed-cirru/grammars/tree-sitter-cirru"
+rev = "HEAD"

@@ -1,0 +1,12 @@
+name = "Cirru"
+grammar = "cirru"
+path_suffixes = ["cirru"]
+line_comments = ["; "]
+tab_size = 2
+hard_tabs = false
+word_characters = ["-", "?", "!", "+", "*", "$", "@", "#", "%", "&", "_", "=", "|", ":", ".", "<", ">"]
+increase_indent_pattern = "\\$\\s*$"
+brackets = [
+  { start = "(", end = ")", close = true, newline = true },
+  { start = "\"", end = "\"", close = true, newline = false, not_in = ["comment"] }
+]

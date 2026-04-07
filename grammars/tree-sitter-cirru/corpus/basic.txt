@@ -1,0 +1,103 @@
+====================================
+basic forms
+====================================
+
+defn fib (x)
+  if (< x 2) 1
+    +
+      fib $ dec x
+      fib $ - x 2
+
+; comment line
+set
+  add 1 $
+  , x y
+
+------------------------------------
+
+(source_file
+  (token)
+  (token)
+  (list
+    (token))
+  (token)
+  (list
+    (token)
+    (token)
+    (token))
+  (token)
+  (token)
+  (token)
+  (operator)
+  (token)
+  (token)
+  (token)
+  (operator)
+  (token)
+  (token)
+  (token)
+  (comment_line)
+  (token)
+  (token)
+  (token)
+  (operator)
+  (operator)
+  (token)
+  (token))
+
+====================================
+string with escapes
+====================================
+
+println "hello\nworld"
+
+------------------------------------
+
+(source_file
+  (token)
+  (string
+    (string_content)
+    (escape_sequence)
+    (string_content)))
+
+====================================
+comment line
+====================================
+
+;; this is a comment
+token-after
+
+------------------------------------
+
+(source_file
+  (comment_line)
+  (token))
+
+====================================
+operators
+====================================
+
+a $ b c
+, x
+
+------------------------------------
+
+(source_file
+  (token)
+  (operator)
+  (token)
+  (token)
+  (operator)
+  (token))
+
+====================================
+empty list
+====================================
+
+list ()
+
+------------------------------------
+
+(source_file
+  (token)
+  (list))
